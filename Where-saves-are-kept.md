@@ -13,7 +13,7 @@ use the same choice.
   later. Game details are cached on the PC (`drive-cache.json`), so only games changed since last
   time are downloaded. If you press **Play** before Drive has answered, the button reads
   **Syncing saves…** until the newest saves are down; the game then starts by itself.
-- The sign-in is stored encrypted on your PC. **Settings → Google account → Sign out** removes it.
+- The sign-in is stored encrypted on your PC. **Settings → Saves & sync → Google account → Sign out** removes it.
   You can also revoke access at <https://myaccount.google.com/permissions>.
 
 ## A synced folder

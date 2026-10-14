@@ -11,6 +11,10 @@ the game's page. VN Shelf then treats the game as closed and uploads.
 VN Shelf first shows the library from last time, then refreshes it from Drive a second or two
 later. Give it a moment. If it's still missing, the other PC may not have finished uploading.
 
+**I closed VN Shelf but it's still running.**
+Closing the window keeps it in the tray so saves keep syncing. Right-click the tray icon and choose
+**Quit**, or make the X quit in **Settings → General → When you close the window**.
+
 **"Shared folder not reachable".**
 In synced-folder mode, the sync app (Google Drive, OneDrive, Dropbox…) must be running and signed
 in. You can play anyway; saves upload once the folder is back.
@@ -36,10 +40,10 @@ See the limits in [[Conflicts and safety]]. Pick the game's save subfolder, or u
 limit the location to the save files.
 
 **Google Drive: "Signed out of Google Drive".**
-Your sign-in expired or was revoked. Sign in again in **Settings**. You can play in the meantime.
+Your sign-in expired or was revoked. Sign in again in **Settings → Saves & sync**. You can play in the meantime.
 
 **The game needs Japanese locale.**
-Set Locale Emulator's `LEProc.exe` in **Settings**, then tick **Start through Locale Emulator** on the
+Set Locale Emulator's `LEProc.exe` in **Settings → Games & tools**, then tick **Start through Locale Emulator** on the
 game's page.
 
 **An update didn't finish (VN Shelf closed but didn't come back, or is still the old version).**
@@ -49,7 +53,7 @@ built-in updater had this bug, fixed in 0.3.1. The updater writes `vnshelf-updat
 to your Temp folder (`%TEMP%`), which shows how far it got.
 
 **Changing the language.**
-**Settings → Language**: Automatic (follows Windows), English or 日本語.
+**Settings → General → Language**: Automatic (follows Windows), English or 日本語.
 
 ![The Japanese interface](https://raw.githubusercontent.com/stagefuel/vn-shelf/main/docs/screenshots/game-ja.png)
 

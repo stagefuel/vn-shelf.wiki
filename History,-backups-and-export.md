@@ -14,7 +14,7 @@ lists these versions, newest first:
 **Restore** puts that version back on this PC (after backing up what's there now) and makes it the
 latest version for every PC.
 
-The newest **10** versions are kept by default. Change it in **Settings → Older versions to keep
+The newest **10** versions are kept by default. Change it in **Settings → Saves & sync → Older versions to keep
 per game**.
 
 ## Export saves

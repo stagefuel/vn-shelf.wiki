@@ -4,7 +4,7 @@ VN Shelf can start other programs with a game and close them again when it close
 are a text hooker, an OCR popup dictionary, or an upscaler.
 
 ## Setting up
-1. **Settings → Companion tools → + Add a tool.**
+1. **Settings → Games & tools → + Add a tool.**
 2. Give it a name and choose its program (`.exe`, `.bat`, `.cmd` or a shortcut).
 3. Optionally:
    - **Options:** command-line arguments. `{gameExe}`, `{gameDir}` and `{title}` are replaced with

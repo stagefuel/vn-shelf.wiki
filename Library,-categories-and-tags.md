@@ -1,8 +1,12 @@
 # Library, categories and tags
 
 ## Home
-VN Shelf opens on **Home**: one row of the games you played most recently on this PC, stretched to
-the window's width. Before you've played anything, it shows the newest games instead.
+VN Shelf opens on **Home**. At the top is the game you played last on this PC: its cover, title,
+developer, release year, time played, when you last played and the start of its description, with a
+big **▶ Play** button and a **Game page** button. Below it is a row of your other recent games.
+Before you've played anything, Home shows the newest games instead.
+
+Clicking **VN Shelf** in the top-left corner always brings you back to Home.
 
 ![Home](https://raw.githubusercontent.com/stagefuel/vn-shelf/main/docs/screenshots/home.png)
 
@@ -21,6 +25,14 @@ Badges on covers show each game's sync state: **Synced**, **To upload**, **Newer
 ## Search
 The search box matches titles, alternative titles and aliases, developers, categories and VNDB
 tags. Several words must all match.
+
+As you type, a list suggests what you might mean:
+- **Game:** opens that game's page
+- **Tag:** lists every game with that VNDB tag
+- **Developer:** shows that developer's games
+- **Category:** opens that category
+
+Pick one with the mouse, or with **↑** / **↓** and **Enter**. **Esc** closes the list.
 
 ## Categories
 Categories are your own groups (*Reading*, *Finished*, *Favourites*, a brand, anything). They
@@ -57,7 +69,7 @@ with that tag.
   pages and tag lists; Home, All games and categories are in the sidebar, so it's hidden there.
 - **Top bar (Windows):** the window's title bar is merged into VN Shelf's own bar. Drag it to move the
   window, and double-click it to maximise.
-- **Background image:** **Settings → Background (this PC)**. Pick any image, then adjust **Darken** and
+- **Background image:** **Settings → Look → Background (this PC)**. Pick any image, then adjust **Darken** and
   **Blur**; the bars turn see-through over it. The image is copied into VN Shelf's settings folder,
   so it stays even if you move the original. Each PC can have its own.
 

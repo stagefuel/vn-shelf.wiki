@@ -37,6 +37,13 @@ Press **▶ Play**. VN Shelf:
 2. starts the game
 3. uploads your saves when you close it
 
+While it checks and downloads, the button reads **Syncing saves…**. A bigger sync shows a progress
+bar with how many files and MB are done.
+
+## 6. Leave it running (optional)
+Closing the window keeps VN Shelf in the tray, where it keeps your saves in sync. You can also have
+it start with Windows. See [[Running in the background]].
+
 ## On your second PC
 Install VN Shelf the same way and choose the **same** storage option. Your library appears with
 each game marked **Not on this PC**. Press **Play** once and show VN Shelf where that game's `.exe`

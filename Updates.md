@@ -8,13 +8,22 @@ From 0.3.0, VN Shelf updates itself.
   - **Hide** dismisses it until the *next* version comes out.
 
   A small **Update … available** pill stays in the top bar either way.
-- **Check by hand:** **Settings → Updates → Check now**.
+- **Check by hand:** **Settings → Updates & about → Check now**.
+- **See what's in your version:** **Settings → Updates & about → View patch notes**, with
+  **Show every version** for the full history. **GitHub page** opens the project.
 - **Turn the automatic check off:** untick **Check for updates when VN Shelf starts**.
 
 ## What "Update and restart" does
 1. Downloads the new portable `.exe` from the GitHub release.
 2. Checks its size and SHA-256 checksum against what GitHub publishes. A mismatch is refused.
-3. Closes VN Shelf, replaces the old `.exe` with the new one, and starts it again.
+3. Closes VN Shelf and waits until it has fully exited.
+4. Saves the new version under its own name (`VN-Shelf-0.4.1-portable.exe` becomes
+   `VN-Shelf-0.5.0-portable.exe`), removes the old file, and starts the new one. If you renamed the
+   `.exe` to something without a version in it, your name is kept.
+
+From 0.5.0 on, the file name follows the version. Earlier versions kept the old file name, so an
+updated exe could still say 0.4.1. If you start VN Shelf with Windows, that entry follows the new
+file automatically.
 
 Your settings, library and saves aren't touched: they live outside the `.exe`.
 

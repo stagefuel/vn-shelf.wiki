@@ -18,6 +18,7 @@ PCs. You add your games, VN Shelf finds where each one saves, and pressing **Pla
 - [[Companion tools]]: start a text hooker, meikipop or Magpie with a game
 - [[History, backups and export]]: restoring old saves, exporting and importing a .zip
 - [[Conflicts and safety]]: what happens when both PCs saved, and the safety limits
+- [[Running in the background]]: the tray, and starting with Windows
 - [[Updates]]: how VN Shelf updates itself
 - [[Known save locations]]: where common Japanese VN developers' games keep their saves
 - [[Troubleshooting]]: common problems and fixes

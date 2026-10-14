@@ -9,6 +9,7 @@
 - [[Companion tools]]
 - [[History, backups and export]]
 - [[Conflicts and safety]]
+- [[Running in the background]]
 - [[Updates]]
 
 **Reference**
