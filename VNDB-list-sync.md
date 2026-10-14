@@ -48,6 +48,10 @@ dates. You don't have to fill them in yourself:
 
 Neither is changed if it's already set. This works with or without VNDB.
 
+VNDB doesn't let apps **clear** a date. If you clear Started or Finished in VN Shelf, it stays cleared
+here, but VNDB keeps its date until you remove it on vndb.org. A date set or changed later on either
+side syncs as usual. Clearing **your rating** works on both sides.
+
 ## Your VNDB list
 The **Your VNDB list** page in the sidebar shows the VNs on your list that **aren't in your library**:
 cover, status and your rating, with a status filter.
