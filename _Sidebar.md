@@ -6,6 +6,7 @@
 - [[Importing a VN folder]]
 - [[Finding save folders]]
 - [[Library, categories and tags]]
+- [[VNDB list sync]]
 - [[Companion tools]]
 - [[History, backups and export]]
 - [[Conflicts and safety]]

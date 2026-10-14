@@ -1,0 +1,99 @@
+# VNDB list sync
+
+From 0.8.0, VN Shelf can keep your library and your [VNDB](https://vndb.org) list the same. Change a
+status, rating or label on either side, and the other side follows.
+
+## Connecting
+1. Log in on vndb.org and open **My Profile → Applications**.
+2. Create a token with **Access to my list** and **Edit my list** ticked, and copy it.
+3. In VN Shelf, open **Settings → VNDB**, paste the token and press **Connect**.
+
+The first sync starts straight away. **Your VNDB list** then appears in the sidebar.
+
+About the token:
+- It's stored on **this PC only**, encrypted with Windows' credential protection.
+- It's never put in your shared storage, and **Copy settings from another PC** doesn't copy it.
+  Connect on each PC where you want the sync. One connected PC is enough, because the results
+  reach your other PCs with the library anyway.
+- **Disconnect** (Settings → VNDB) deletes it. You can also delete the token on vndb.org.
+- A token with only **Access to my list** works too. VN Shelf then reads your list but sends nothing
+  back, and Settings → VNDB says so.
+
+## What syncs
+Only games **linked to VNDB** take part, meaning games matched with **Find on VNDB…** or when they
+were imported. For each one:
+
+| In VN Shelf | On VNDB |
+|---|---|
+| Reading status: Reading, Finished, On hold, Dropped, Plan to read | The labels Playing, Finished, Stalled, Dropped, Wishlist |
+| A category | Your own label with the same name (upper/lower case ignored) |
+| Your rating (1–10) | Your vote |
+| Started / Finished dates | Start date / finish date |
+
+- **Notes never sync**, in either direction.
+- Categories without a matching label stay in VN Shelf only. Make a label on vndb.org (in your list's
+  label settings) to start syncing a category. On a game's page, categories that sync carry a small
+  **VNDB** mark.
+- When you change the status, VN Shelf also removes the old status label on VNDB, so a VN is never
+  left as both Playing and Finished. If a VN already has several status labels on VNDB, VN Shelf
+  shows the most advanced: Finished, then Playing, Stalled, Dropped, Wishlist.
+- VNs on your **Blacklist** are left alone.
+
+### Rating and dates
+The **Your rating & dates** box on each game's page has your rating and the Started and Finished
+dates. You don't have to fill them in yourself:
+- **Started** is set to today when the game first becomes **Reading**, whether you choose it or play
+  the game for over a minute.
+- **Finished** is set to today when you mark the game **Finished**.
+
+Neither is changed if it's already set. This works with or without VNDB.
+
+## Your VNDB list
+The **Your VNDB list** page in the sidebar shows the VNs on your list that **aren't in your library**:
+cover, status and your rating, with a status filter.
+- **+ Add** puts the VN in your library with its VNDB info and cover. It shows as *Not on this PC*
+  until you find its program (**Find…** on its page, or press Play).
+- **Link to "…"** appears when your library has a game with the same name that isn't linked to VNDB
+  yet. Linking it is the same as picking that VN in **Find on VNDB…**, and its status and labels sync
+  from then on.
+- Click a cover to open the VN on vndb.org.
+
+## When it syncs
+- when VN Shelf starts
+- every 15 minutes while it runs (also in the tray)
+- about 5 seconds after you change a status, category, rating or date (changes made close together
+  go in one sync)
+- when you press **Sync with VNDB now**, in Settings → VNDB or on the list page
+
+Usually a sync is one or two requests: VN Shelf asks only for entries changed since the last sync.
+Every few hours it reads the whole list, to notice VNs you removed on the website. Requests are sent
+at most one per second, and if VNDB says to slow down, VN Shelf waits and tries again.
+
+## How changes are merged
+VN Shelf remembers what both sides agreed on at the last sync, stored with the game, so all your PCs
+share it. At each sync, each field is compared with that:
+- **Changed on one side only:** that change wins.
+- **Changed on both sides:** the **newer** change wins, without asking.
+- **Different fields changed on each side:** both are kept. For example, a status changed in VN
+  Shelf and a vote changed on the website are both kept.
+- **Categories and labels** merge one at a time. One added on either side is added to the other, and
+  one removed on either side is removed from the other.
+
+**The first sync of a game** never takes anything away. Labels and categories from both sides are
+combined, and a field that's empty on one side takes the other side's value. When both sides have
+a different value, the newer one wins.
+
+**Removed from your VNDB list:** the game's status, rating and dates are cleared in VN Shelf too.
+Anything you changed in VN Shelf since the last sync is kept, and puts the VN back on the list.
+
+**Offline, or VNDB refused a change:** nothing is lost. The change stays and is sent at the next
+sync. Settings → VNDB shows the last error.
+
+## Troubleshooting
+- **"VNDB didn't accept the token."** The token was deleted or mistyped. Make a new one and connect
+  again.
+- **A category doesn't sync.** Check that a VNDB label with the same name exists. Settings → VNDB
+  lists the labels it found. Labels you just made on vndb.org are picked up at the next sync.
+- **A game doesn't sync.** It needs to be linked to VNDB: on its page, **Find on VNDB…**.
+- **Changes on the website take a while to appear.** Press **Sync with VNDB now**, or wait for the
+  15-minute sync.

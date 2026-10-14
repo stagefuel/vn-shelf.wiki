@@ -46,8 +46,13 @@ Each game can have a reading status: **Plan to read**, **Reading**, **On hold**,
 - Playing a game for more than a minute marks it **Reading** if it had no status (or was
   **Plan to read**).
 
-The statuses match VNDB's list labels (Playing, Finished, Stalled, Dropped, Wishlist), so they can
-sync with your VNDB list once VNDB list support is added.
+The statuses match VNDB's list labels (Playing, Finished, Stalled, Dropped, Wishlist). Connect
+your VNDB account and they sync with your list: see [[VNDB list sync]].
+
+## Rating and dates
+Each game's page has a **Your rating & dates** box: a 1–10 rating and the dates you started and
+finished it. **Started** fills itself in when a game becomes Reading, and **Finished** when you mark it
+Finished. Both sync to your other PCs with the game, and with your VNDB list if it's connected.
 
 ## Categories
 Categories are your own groups (*Reading*, *Finished*, *Favourites*, a brand, anything). They

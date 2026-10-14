@@ -15,6 +15,7 @@ PCs. You add your games, VN Shelf finds where each one saves, and pressing **Pla
 - [[Importing a VN folder]]: add a whole collection at once
 - [[Finding save folders]]: auto-detect, finding it while you play, registry saves, choosing a folder yourself
 - [[Library, categories and tags]]: home page, sorting, categories, VNDB info and tags, notes
+- [[VNDB list sync]]: keep reading status, rating, dates and labels in sync with your VNDB list
 - [[Companion tools]]: start a text hooker, meikipop or Magpie with a game
 - [[History, backups and export]]: restoring old saves, exporting and importing a .zip
 - [[Conflicts and safety]]: what happens when both PCs saved, and the safety limits
