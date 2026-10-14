@@ -18,7 +18,13 @@ sign in, without opening its window. From there it:
 - uploads anything that couldn't upload last time (for example, if you were offline)
 - checks again every few minutes
 
-It's off by default, and each PC has its own setting. Updating VN Shelf keeps the setting working,
+It's off by default, and each PC has its own setting.
+
+## Changes from your other PC
+While VN Shelf is running it checks for changes made by your other PC: every 20 seconds with the
+window open, every 2 minutes from the tray. New games appear and badges update by themselves. In
+Google Drive mode each check is one small request; in folder mode it only compares file sizes and
+times. Updating VN Shelf keeps the setting working,
 even though the update gives the `.exe` a new name.
 
 On Linux, the same option is called **Start VN Shelf when you log in**. It adds an entry to

@@ -15,6 +15,14 @@ later. Give it a moment. If it's still missing, the other PC may not have finish
 Closing the window keeps it in the tray so saves keep syncing. Right-click the tray icon and choose
 **Quit**, or make the X quit in **Settings → General → When you close the window**.
 
+**"The game is open".**
+VN Shelf won't download saves while that game is running, because the open game could write its
+older saves back over them. Close the game (check the system tray too), then press **Try again**.
+
+**A game asks for administrator rights.**
+Some games need them. VN Shelf shows Windows' permission prompt; choose **Yes** to start the game.
+Choosing **No** starts nothing and changes nothing.
+
 **"Shared folder not reachable".**
 In synced-folder mode, the sync app (Google Drive, OneDrive, Dropbox…) must be running and signed
 in. You can play anyway; saves upload once the folder is back.

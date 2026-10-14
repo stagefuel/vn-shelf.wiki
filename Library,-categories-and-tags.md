@@ -19,6 +19,10 @@ filters (with **×** to clear them), and **Sort by**:
 
 Your sort choice is remembered.
 
+**Play time** is the time the game itself ran, on all your PCs together (hover over it on a game's
+page to see each PC's share). Launchers, the wait after a game closes and time the PC was asleep
+don't count.
+
 Badges on covers show each game's sync state: **Synced**, **To upload**, **Newer saves**,
 **Conflict**, **Offline**, **No save folder**, **Not on this PC**, **Playing**.
 
