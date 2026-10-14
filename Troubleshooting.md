@@ -38,8 +38,16 @@ Your sign-in expired or was revoked. Sign in again in **Settings**. You can play
 Set Locale Emulator's `LEProc.exe` in **Settings**, then tick **Start through Locale Emulator** on the
 game's page.
 
+**An update didn't finish (VN Shelf closed but didn't come back, or is still the old version).**
+Download the latest `VN-Shelf-<version>-portable.exe` from the
+[Releases page](https://github.com/stagefuel/vn-shelf/releases) and replace your old one. 0.3.0's
+built-in updater had this bug, fixed in 0.3.1. The updater writes `vnshelf-update-<number>.log`
+to your Temp folder (`%TEMP%`), which shows how far it got.
+
 **Changing the language.**
 **Settings → Language**: Automatic (follows Windows), English or 日本語.
+
+![The Japanese interface](https://raw.githubusercontent.com/stagefuel/vn-shelf/main/docs/screenshots/game-ja.png)
 
 Still stuck? [Open an issue](https://github.com/stagefuel/vn-shelf/issues). If it's about save
 locations, include the game, its engine and what **Save once** found.

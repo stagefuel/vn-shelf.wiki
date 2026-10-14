@@ -25,6 +25,8 @@ You can also pick the language here (Automatic, English or 日本語).
   VNDB to get its cover, description and tags.
 - **A whole folder of games:** use **Import folder…**. See [[Importing a VN folder]].
 
+![A game page](https://raw.githubusercontent.com/stagefuel/vn-shelf/main/docs/screenshots/game.png)
+
 ## 4. Make sure each game has a save folder
 Open a game. If **Save locations** is empty, use **Auto-detect**, **Save once**, or **Choose folder…**.
 See [[Finding save folders]]. Games without a save folder still launch, but their saves don't sync.

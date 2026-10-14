@@ -3,6 +3,8 @@
 **Import folder…** (top bar) adds many games at once. It's the fastest way to set up a big
 collection such as `D:\VN` or `E:\Games\Visual novels`.
 
+![Import folder: every game found and matched on VNDB](https://raw.githubusercontent.com/stagefuel/vn-shelf/main/docs/screenshots/import.png)
+
 ## What happens
 1. **Choose the folder.** VN Shelf looks through it and its subfolders (up to four levels deep).
 2. **Each game's folder and main program are found.** A folder counts as a game once it holds a

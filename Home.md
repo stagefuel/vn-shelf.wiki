@@ -5,6 +5,8 @@ PCs. You add your games, VN Shelf finds where each one saves, and pressing **Pla
 - brings down newer saves from your other PC first
 - uploads yours when you close the game
 
+![VN Shelf home](https://raw.githubusercontent.com/stagefuel/vn-shelf/main/docs/screenshots/home.png)
+
 **New here?** Start with **[[Getting started]]**.
 
 ## Guides

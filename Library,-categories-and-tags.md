@@ -1,12 +1,14 @@
 # Library, categories and tags
 
 ## Home
-VN Shelf opens on **Home**:
-- **Continue reading:** the games you played most recently on this PC
-- **Recently added:** the newest games in your library
-- how many games you have, and how many hours you've played on this PC
+VN Shelf opens on **Home**: one row of the games you played most recently on this PC, stretched to
+the window's width. Before you've played anything, it shows the newest games instead.
+
+![Home](https://raw.githubusercontent.com/stagefuel/vn-shelf/main/docs/screenshots/home.png)
 
 ## The library
+![Library](https://raw.githubusercontent.com/stagefuel/vn-shelf/main/docs/screenshots/library.png)
+
 **All games** (sidebar) shows everything. The toolbar shows how many games match, any active
 filters (with **×** to clear them), and **Sort by**:
 - Title, Last played, Recently added, Release date, VNDB rating, Length, Time played
@@ -48,6 +50,17 @@ To link a game, or change its match, use **Find on VNDB…** under *Details*.
 The game's strongest VNDB tags appear under its description. **Spoiler tags** (dashed outline) stay
 hidden until you press **Show N spoiler tags**. Click any tag to list every game in your library
 with that tag.
+
+## Look and navigation
+- **Back and forward:** the mouse's side buttons, **Alt+←** / **Alt+→** and the **← Back** button move
+  through Home, the library (with its filters) and game pages, like a browser.
+- **Top bar (Windows):** the window's title bar is merged into VN Shelf's own bar. Drag it to move the
+  window, and double-click it to maximise.
+- **Background image:** **Settings → Background (this PC)**. Pick any image, then adjust **Darken** and
+  **Blur**; the bars turn see-through over it. The image is copied into VN Shelf's settings folder,
+  so it stays even if you move the original. Each PC can have its own.
+
+![Home with a background image](https://raw.githubusercontent.com/stagefuel/vn-shelf/main/docs/screenshots/home-background.png)
 
 ## Notes
 Each game has a **Notes** box for routes you've finished, where you stopped, or anything else.

@@ -18,6 +18,10 @@ From 0.3.0, VN Shelf updates itself.
 
 Your settings, library and saves aren't touched: they live outside the `.exe`.
 
+Each step is logged to `vnshelf-update-<number>.log` in your Temp folder (`%TEMP%`). If an update
+ever doesn't finish, download the new version from the Releases page by hand. (0.3.0's own updater
+had this problem; it was fixed in 0.3.1, so update from 0.3.0 by hand once.)
+
 Close running games first; VN Shelf asks you to.
 
 If you run VN Shelf from the **zip** download rather than the portable `.exe`, the button opens the
