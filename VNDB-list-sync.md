@@ -25,7 +25,7 @@ were imported. For each one:
 
 | In VN Shelf | On VNDB |
 |---|---|
-| Reading status: Reading, Finished, On hold, Dropped, Plan to read | The labels Playing, Finished, Stalled, Dropped, Wishlist |
+| Reading statuses: Reading, Finished, On hold, Dropped, Plan to read (several allowed) | The labels Playing, Finished, Stalled, Dropped, Wishlist |
 | A category | Your own label with the same name (upper/lower case ignored) |
 | Your rating (1–10) | Your vote |
 | Started / Finished dates | Start date / finish date |
@@ -34,9 +34,10 @@ were imported. For each one:
 - Categories without a matching label stay in VN Shelf only. Make a label on vndb.org (in your list's
   label settings) to start syncing a category. On a game's page, categories that sync carry a small
   **VNDB** mark.
-- When you change the status, VN Shelf also removes the old status label on VNDB, so a VN is never
-  left as both Playing and Finished. If a VN already has several status labels on VNDB, VN Shelf
-  shows the most advanced: Finished, then Playing, Stalled, Dropped, Wishlist.
+- **Statuses work like VNDB's labels.** A game can have several (Playing and Finished when
+  re-reading, for example). Ticking or unticking one in VN Shelf adds or removes only that label on
+  VNDB. Your other status labels are never removed. VNs with several status labels on VNDB get all
+  of them in VN Shelf.
 - VNs on your **Blacklist** are left alone.
 
 ### Rating and dates
@@ -77,15 +78,16 @@ at most one per second, and if VNDB says to slow down, VN Shelf waits and tries 
 VN Shelf remembers what both sides agreed on at the last sync, stored with the game, so all your PCs
 share it. At each sync, each field is compared with that:
 - **Changed on one side only:** that change wins.
-- **Changed on both sides:** the **newer** change wins, without asking.
-- **Different fields changed on each side:** both are kept. For example, a status changed in VN
-  Shelf and a vote changed on the website are both kept.
-- **Categories and labels** merge one at a time. One added on either side is added to the other, and
-  one removed on either side is removed from the other.
+- **Changed on both sides:** the **newer** change wins, without asking (rating and dates).
+- **Different fields changed on each side:** both are kept. For example, a status ticked in VN Shelf
+  and a vote changed on the website are both kept.
+- **Statuses, categories and labels** merge one at a time. One added on either side is added to the
+  other, and one removed on either side is removed from the other. Changes to different statuses on
+  each side are all kept, so a status is never overwritten by a different one.
 
-**The first sync of a game** never takes anything away. Labels and categories from both sides are
-combined, and a field that's empty on one side takes the other side's value. When both sides have
-a different value, the newer one wins.
+**The first sync of a game** never takes away categories or labels: those from both sides are
+combined. A field that's empty on one side takes the other side's value. When both sides have a
+different value (or different statuses), the newer side wins.
 
 **Removed from your VNDB list:** the game's status, rating and dates are cleared in VN Shelf too.
 Anything you changed in VN Shelf since the last sync is kept, and puts the VN back on the list.

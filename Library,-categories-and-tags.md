@@ -39,12 +39,16 @@ As you type, a list suggests what you might mean:
 Pick one with the mouse, or with **↑** / **↓** and **Enter**. **Esc** closes the list.
 
 ## Reading status
-Each game can have a reading status: **Plan to read**, **Reading**, **On hold**, **Finished** or
-**Dropped**. Pick it on the game's page, next to **Play**. It syncs to your other PCs with the game.
-- Statuses in use appear in the sidebar under **Reading status**, with counts; click one to list
-  those games. The status also shows under each cover, and **Sort by → Reading status** groups them.
-- Playing a game for more than a minute marks it **Reading** if it had no status (or was
-  **Plan to read**).
+Each game can have reading statuses: **Plan to read**, **Reading**, **On hold**, **Finished** and
+**Dropped**. Like the labels on a VNDB list, a game can have more than one, for example Reading and
+Finished when you re-read something. Click the status button next to **Play** and tick or untick
+them. They sync to your other PCs with the game.
+- Statuses in use appear in the sidebar under **Reading status**, with counts. A game is listed under
+  each of its statuses; click one to list those games.
+- Each cover shows the main status (in the order Finished, Reading, On hold, Dropped, Plan to read)
+  and "+1" for each other one. **Sort by → Reading status** sorts by the main status.
+- Playing a game for more than a minute adds **Reading** if it had no status, or only **Plan to
+  read**. Nothing is taken away.
 
 The statuses match VNDB's list labels (Playing, Finished, Stalled, Dropped, Wishlist). Connect
 your VNDB account and they sync with your list: see [[VNDB list sync]].
