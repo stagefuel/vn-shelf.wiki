@@ -82,6 +82,31 @@ Games linked to VNDB show an **About** section:
 **Refresh from VNDB** updates the info. Games added before 0.3.0 show **Get info from VNDB** instead.
 To link a game, or change its match, use **Find on VNDB…** under *Details*.
 
+## Screenshots, related VNs, characters and staff
+Below the rest of a linked game's page, VN Shelf shows more from VNDB. It needs no VNDB account.
+
+- **Screenshots:** click one to view it full size. ← and → move between them, and Escape closes the
+  viewer.
+  - Only the **Japanese** release's screenshots are shown.
+  - If VNDB has none from a Japanese release, the **English** release's are shown instead.
+  - If there are neither, the section isn't shown. Screenshots from other languages' releases never
+    are.
+- **Related:** prequels, sequels, fandiscs, side stories, same series or setting, alternative
+  versions and so on. Each is marked **In your library**, with its statuses on your VNDB list, or
+  **On your VNDB list**. Click one to open it in VN Shelf (if it's in your library) or on vndb.org.
+  **+ Add** puts it in your library.
+- **Characters:** protagonists first, then main, side and minor characters. Click one for their
+  details, description and traits. Characters whose existence is a spoiler, and spoiler traits, stay
+  hidden until you ask to see them.
+- **Staff:** the brand, director, scenario, character design, art, music and songs, with everyone else
+  under **Other staff**. Point at a name to see their notes for this game.
+  - **Click any name** to see everything that person or brand worked on, newest first, with their
+    role in each. Those in your library are marked, and **+ Add** adds the others.
+    **Back** returns to the game.
+
+These are kept on your PC for a week, so the page opens instantly next time. When VNDB can't be
+reached, the last copy is shown.
+
 ## Tags
 The game's strongest VNDB tags appear under its description. **Spoiler tags** (dashed outline) stay
 hidden until you press **Show N spoiler tags**. Click any tag to list every game in your library
