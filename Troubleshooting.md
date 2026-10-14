@@ -36,7 +36,7 @@ VN Shelf thinks the game is running on your other PC. If you closed it there, gi
 moment and retry, or press **Play anyway**.
 
 **Auto-detect finds nothing.**
-Use **Save once** (see [[Finding save folders]]). For games that only write their save file when
+Press **Play**, save once and close the game: VN Shelf then shows what changed (see [[Finding save folders]]). For games that only write their save file when
 you return to the title screen, do that before closing.
 
 **A save location says "this PC only".**
@@ -66,4 +66,4 @@ to your Temp folder (`%TEMP%`), which shows how far it got.
 ![The Japanese interface](https://raw.githubusercontent.com/stagefuel/vn-shelf/main/docs/screenshots/game-ja.png)
 
 Still stuck? [Open an issue](https://github.com/stagefuel/vn-shelf/issues). If it's about save
-locations, include the game, its engine and what **Save once** found.
+locations, include the game, its engine and what VN Shelf found after you played.

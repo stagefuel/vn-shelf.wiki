@@ -34,6 +34,30 @@ Either way, nothing is lost. See [[History, backups and export]].
   when the cloud copy hasn't changed meanwhile. The background never downloads or asks anything.
 - **Unexpected errors** are written to `error.log` in VN Shelf's settings folder.
 
+## Two PCs uploading at the same moment
+If both PCs upload the same game within moments of each other, one upload replaces the other in
+the shared storage. VN Shelf notices this and asks which saves to keep:
+- **Folder mode:** each upload goes into a folder of its own, so a sync app merging two uploads can
+  never mix their files. If the sync app keeps a "conflicted copy" of the sync record, the replaced
+  upload is moved into History after a day, where it can still be restored.
+- **Both modes:** every sync record lists the uploads it grew from. If this PC's last upload isn't
+  among them, another PC replaced it, and you get the usual "saves changed on both PCs" choice
+  instead of a download over your saves. VN Shelf also re-checks shortly after each upload (a few
+  seconds on Google Drive, and twice within two minutes in folder mode), so you hear about it straight away.
+
+Update every PC to 0.7 or newer: older versions can't read uploads made in the new folder layout.
+They say "Still downloading" until they're updated, and don't lose anything.
+
+## Two games, one save folder
+Adding a save location that another game on this PC already syncs (the same folder, or one inside
+or around it, or the same registry key) asks first. Two games syncing the same saves would
+overwrite each other's.
+
+## The game is open elsewhere
+If saves can't come down because the game is running (started outside VN Shelf), choose **Wait for
+it to close**. VN Shelf then syncs by itself as soon as you close the game, and counts the time it
+was open.
+
 ## Save-folder limits
 These stop VN Shelf from syncing something huge by accident:
 

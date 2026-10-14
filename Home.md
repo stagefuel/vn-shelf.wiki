@@ -13,7 +13,7 @@ PCs. You add your games, VN Shelf finds where each one saves, and pressing **Pla
 - [[Getting started]]: download, first run, adding your first games
 - [[Where saves are kept]]: Google Drive sign-in vs. a synced folder, and which to pick
 - [[Importing a VN folder]]: add a whole collection at once
-- [[Finding save folders]]: auto-detect, Save once, choosing a folder yourself, file patterns
+- [[Finding save folders]]: auto-detect, finding it while you play, registry saves, choosing a folder yourself
 - [[Library, categories and tags]]: home page, sorting, categories, VNDB info and tags, notes
 - [[Companion tools]]: start a text hooker, meikipop or Magpie with a game
 - [[History, backups and export]]: restoring old saves, exporting and importing a .zip

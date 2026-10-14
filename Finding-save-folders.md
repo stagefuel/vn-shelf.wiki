@@ -35,16 +35,33 @@ It also finds:
 
 See [[Known save locations]].
 
-## Save once
-For games auto-detect can't place:
-1. Press **Save once…** and **Start the game**.
-2. In the game, make one save (or start a new game and save).
-3. Close the game.
+## Found while you play
+For a game without a save folder, just press **▶ Play**:
+1. Play as usual, and save at least once.
+2. Close the game.
+3. VN Shelf asks **Where does this game save?** and lists the places that changed while the game
+   ran: the game folder, AppData, Documents and Saved Games, plus registry keys (see below). Tick
+   the right one and press **Use selected**. The first upload follows straight away (or, if your
+   other PC already uploaded saves for this game, you choose which to keep).
 
-VN Shelf then lists every file created or changed while the game ran, across the game folder,
-AppData, Documents and Saved Games. Programs that constantly write files (browsers, Discord,
-Windows, caches, logs) are left out. Folders named after the game, and files that look like saves,
-are ranked first. Tick the right folder and press **Use selected**.
+How it decides:
+- Programs that constantly write files are left out: browsers, Discord, Steam, sync apps, GPU and
+  shader caches, Windows itself, logs and temp files.
+- Folders named after the game, and files that look like saves, are ranked first and ticked.
+- **Ask me next time** if you didn't save that session: it looks again the next time you play.
+- **Somewhere else…** to pick the folder yourself.
+
+## Registry saves
+A few games (mostly older ones) keep their saves or cleared-route data in the Windows registry,
+under `HKEY_CURRENT_USER\Software\<maker>\<game>`, instead of in files. VN Shelf can sync those:
+- **Found while you play** also lists registry keys named after the game that changed while it ran.
+  It's ticked when no save folder was found; otherwise tick it to sync it alongside the files.
+- **Type a path…** also accepts a key: `HKEY_CURRENT_USER\Software\Maker\Game` (or `HKCU\…`).
+
+The key is stored as a small file next to the save files, so conflicts, History and Restore work
+exactly as for files. For safety, VN Shelf only ever touches keys at least two levels inside
+`HKEY_CURRENT_USER\Software`, never anything machine-wide or belonging to Windows, and it checks
+an export is complete before writing anything into the registry. Registry saves sync on Windows only.
 
 ## Choose folder… / Type a path…
 If you already know the folder, pick it, or paste its path. These all work:

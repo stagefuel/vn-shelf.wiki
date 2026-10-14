@@ -32,7 +32,7 @@ collection such as `D:\VN` or `E:\Games\Visual novels`.
      and passes the safety checks
 
 At the end, VN Shelf tells you how many games got a save folder. Open the others and use
-**Auto-detect** or **Save once** (see [[Finding save folders]]).
+**Auto-detect**, or just press **Play** and VN Shelf finds the save folder while you play (see [[Finding save folders]]).
 
 Games already in your library (same program or folder) are left out of the list.
 

@@ -13,7 +13,7 @@ npm start
 - `src/core/`: plain Node, no Electron. Everything that touches saves:
   - `sync.js` (folder mode), `manifest-sync.js` and `stores.js` (Google Drive mode)
   - `paths.js` (portable paths), `limits.js` (safety rules)
-  - `detect.js` (auto-detect), `snapshot.js` (Save once)
+  - `detect.js` (auto-detect), `snapshot.js` (finding saves while you play), `registry.js` (registry saves), `titles.js` (window titles), `hashcache.js`
   - `importer.js` (bulk import), `vndb.js`, `zip.js`, `savesio.js` (export/import)
   - `tools.js` (companion tools), `updater.js`, `launcher.js` (start and track games),
     `google-oauth.js` and `gdrive.js` (Drive)

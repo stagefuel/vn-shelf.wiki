@@ -18,5 +18,5 @@ and the list helps when you set a location by hand. `<title>` is usually the gam
 | BLACK SHEEP TOWN (Unity) | `<locallow>/MoralityLine/Bst` |
 | Type-Moon (Fate/stay night [Réalta Nua]) | `<game>/faterealtanua_savedata` |
 
-When a game isn't here and auto-detect finds nothing, **Save once** almost always does. Please
+When a game isn't here and auto-detect finds nothing, pressing **Play** (VN Shelf finds the save folder while you play) almost always does. Please
 [open an issue](https://github.com/stagefuel/vn-shelf/issues) with what it found, so it can be added.

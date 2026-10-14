@@ -38,6 +38,17 @@ As you type, a list suggests what you might mean:
 
 Pick one with the mouse, or with **↑** / **↓** and **Enter**. **Esc** closes the list.
 
+## Reading status
+Each game can have a reading status: **Plan to read**, **Reading**, **On hold**, **Finished** or
+**Dropped**. Pick it on the game's page, next to **Play**. It syncs to your other PCs with the game.
+- Statuses in use appear in the sidebar under **Reading status**, with counts; click one to list
+  those games. The status also shows under each cover, and **Sort by → Reading status** groups them.
+- Playing a game for more than a minute marks it **Reading** if it had no status (or was
+  **Plan to read**).
+
+The statuses match VNDB's list labels (Playing, Finished, Stalled, Dropped, Wishlist), so they can
+sync with your VNDB list once VNDB list support is added.
+
 ## Categories
 Categories are your own groups (*Reading*, *Finished*, *Favourites*, a brand, anything). They
 appear in the sidebar like folders, with a count.
@@ -73,11 +84,24 @@ with that tag.
   pages and tag lists; Home, All games and categories are in the sidebar, so it's hidden there.
 - **Top bar (Windows):** the window's title bar is merged into VN Shelf's own bar. Drag it to move the
   window, and double-click it to maximise.
+- **Colours:** **Settings → Look → Colours**. Pick a theme (Night, Midnight, Sakura, Matcha, Ink, or
+  the light Paper), then change any colour: click a swatch or type a code like `#3B3B3B`. The window
+  updates as you go, and VN Shelf warns you if some text would be hard to read.
+- **Fonts:** **Settings → Look → Fonts**. Choose a font for the English interface and one for the
+  Japanese interface (each fills in characters the other lacks), from the fonts installed on your PC
+  or a `.ttf` / `.otf` file you add. A preview shows both.
+- **Play statistics on covers:** **Settings → Look → Show play time and when you last played on
+  covers** (on by default).
 - **Background image:** **Settings → Look → Background (this PC)**. Pick any image, then adjust **Darken** and
   **Blur**; the bars turn see-through over it. The image is copied into VN Shelf's settings folder,
   so it stays even if you move the original. Each PC can have its own.
 
 ![Home with a background image](https://raw.githubusercontent.com/stagefuel/vn-shelf/main/docs/screenshots/home-background.png)
+
+## Titles from the game's window
+For a game that isn't linked to VNDB and still has the title guessed from its folder name, VN Shelf
+uses the name the game shows in its window title when you play it, tidied up (without version
+numbers, "trial" markers or engine names). A title you typed, or one from VNDB, is never replaced.
 
 ## Notes
 Each game has a **Notes** box for routes you've finished, where you stopped, or anything else.

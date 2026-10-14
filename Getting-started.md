@@ -28,7 +28,7 @@ You can also pick the language here (Automatic, English or 日本語).
 ![A game page](https://raw.githubusercontent.com/stagefuel/vn-shelf/main/docs/screenshots/game.png)
 
 ## 4. Make sure each game has a save folder
-Open a game. If **Save locations** is empty, use **Auto-detect**, **Save once**, or **Choose folder…**.
+Open a game. If **Save locations** is empty, use **Auto-detect**, or just press **Play**: VN Shelf finds the save folder while you play. Or **Choose folder…**.
 See [[Finding save folders]]. Games without a save folder still launch, but their saves don't sync.
 
 ## 5. Play
@@ -49,3 +49,7 @@ Install VN Shelf the same way and choose the **same** storage option. Your libra
 each game marked **Not on this PC**. Press **Play** once and show VN Shelf where that game's `.exe`
 is on this PC. The save locations are already set up, because they're stored as portable paths that
 work on any PC.
+
+To give the second PC the same look, use **Settings → General → Copy settings from another PC…**.
+It copies the theme, fonts, background picture, language, sorting and similar preferences. Where
+saves are kept, the PC's name and its programs stay as they are.
