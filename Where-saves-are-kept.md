@@ -9,6 +9,10 @@ use the same choice.
   created (a **VN Shelf** folder), and nothing else in your Drive.
 - Saves are stored by content: each file is uploaded once, and a small list records which files make
   up each version. Only changed files upload, and older versions take almost no extra space.
+- **Start-up:** the library from last time shows at once, then the current one replaces it a moment
+  later. Game details are cached on the PC (`drive-cache.json`), so only games changed since last
+  time are downloaded. If you press **Play** before Drive has answered, the button reads
+  **Syncing saves…** until the newest saves are down; the game then starts by itself.
 - The sign-in is stored encrypted on your PC. **Settings → Google account → Sign out** removes it.
   You can also revoke access at <https://myaccount.google.com/permissions>.
 

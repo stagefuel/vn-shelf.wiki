@@ -7,6 +7,10 @@ The `.exe` isn't code-signed. Click **More info**, then **Run anyway**.
 Some games keep a helper process running, or start in an unusual way. Press **Stop tracking** on
 the game's page. VN Shelf then treats the game as closed and uploads.
 
+**A game I just added on my other PC isn't in the list yet (Google Drive).**
+VN Shelf first shows the library from last time, then refreshes it from Drive a second or two
+later. Give it a moment. If it's still missing, the other PC may not have finished uploading.
+
 **"Shared folder not reachable".**
 In synced-folder mode, the sync app (Google Drive, OneDrive, Dropbox…) must be running and signed
 in. You can play anyway; saves upload once the folder is back.

@@ -52,8 +52,9 @@ hidden until you press **Show N spoiler tags**. Click any tag to list every game
 with that tag.
 
 ## Look and navigation
-- **Back and forward:** the mouse's side buttons, **Alt+←** / **Alt+→** and the **← Back** button move
-  through Home, the library (with its filters) and game pages, like a browser.
+- **Back and forward:** the mouse's side buttons and **Alt+←** / **Alt+→** move through Home, the
+  library (with its filters) and game pages, like a browser. The **← Back** button appears on game
+  pages and tag lists; Home, All games and categories are in the sidebar, so it's hidden there.
 - **Top bar (Windows):** the window's title bar is merged into VN Shelf's own bar. Drag it to move the
   window, and double-click it to maximise.
 - **Background image:** **Settings → Background (this PC)**. Pick any image, then adjust **Darken** and
