@@ -69,8 +69,9 @@ server's search) and reads it. Paths in it are relative to the folder it's in:
 }
 ```
 
-- `kind`: `folder`, `file` or `multipart`.
+- `kind`: `folder`, `file`, `multipart`, or `files` (some files of a folder, e.g. the original disc image next to other versions; paths are relative to that folder).
 - `vids`: VNDB ids. One disc that holds several VNs lists them all.
 - `igdb`: an IGDB id for games that aren't on VNDB.
 - `part`: for parts of one VNDB entry that were released separately (each part is its own item).
+- Several items with the same `vids` and no `part` are versions or editions of one VN; `edition` labels each.
 - `size` and each file's `size` are checked after downloading.
