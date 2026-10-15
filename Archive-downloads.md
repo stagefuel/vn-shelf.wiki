@@ -11,6 +11,9 @@ server that keeps a VN index, VN Shelf can download VNs from it and add them to 
   other PCs.
 - Your account must be allowed to make API tokens. If it isn't, ask the server's admin.
 - **Disconnect** deletes the token on this PC and on the server.
+- **Archive** and the download buttons only appear while you're signed in. If the server stops
+  accepting the token (it was deleted, or your access changed), VN Shelf signs out and they go
+  away until you connect again. A server without a VN index doesn't sign you in at all.
 
 ## Browsing
 **Archive** in the sidebar lists every VN in the index, with covers from VNDB.
