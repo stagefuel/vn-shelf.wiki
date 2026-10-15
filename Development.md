@@ -27,6 +27,8 @@ npm test                                   # unit tests
 node scripts/ui-smoke.js shots/            # two PCs, folder mode
 node scripts/ui-smoke-drive.js shots/      # two PCs, Google Drive mode (fake Drive)
 node scripts/ui-smoke-features.js shots/   # import, tags, categories, notes, tools, export, updates, Japanese
+node scripts/ui-smoke-vndb.js shots/       # VNDB list sync (fake VNDB)
+node scripts/ui-smoke-archive.js shots/    # archive downloads (fake server, needs 7z)
 ```
 The UI checks need a display; on Linux use Xvfb (`Xvfb :97 &` then `DISPLAY=:97`). Set
 `VNS_EXE` to a packaged `VN Shelf.exe` to test a real build. The features check needs internet

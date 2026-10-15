@@ -1,0 +1,73 @@
+# Archive downloads
+
+If you have an account on a [Filebrowser Quantum](https://github.com/gtsteffaniak/filebrowser)
+server that keeps a VN index, VN Shelf can download VNs from it and add them to your library.
+
+## Connecting
+**Settings → Archive**: enter the server address, your username and your password, then **Connect**.
+
+- VN Shelf logs in once and makes an API token named `VN Shelf (<this PC's name>)`. Only that token
+  is kept, encrypted, on this PC. Your password isn't stored, and the token never goes to your
+  other PCs.
+- Your account must be allowed to make API tokens. If it isn't, ask the server's admin.
+- **Disconnect** deletes the token on this PC and on the server.
+
+## Browsing
+**Archive** in the sidebar lists every VN in the index, with covers from VNDB.
+- Search by title (Japanese or English), group, developer or VNDB id.
+- Show **All**, **Not in library**, or **On My List** (with your VNDB account connected).
+- A card's badge shows whether the VN is already in your library, on My List, or downloading.
+- Click a card for its size, edition or part, folder, and VNDB/IGDB links.
+- My List cards get a **↓** button for VNs the archive has.
+
+## Downloading
+**↓** puts a VN in the download queue at the top of the Archive page.
+- One download at a time, in order.
+- **❚❚** pauses and **▶** resumes. A download that was stopped (paused, closed VN Shelf, lost
+  connection) carries on from where it stopped instead of starting over.
+- **✕** cancels and deletes the partly downloaded file. Finished files are kept.
+- Files go to **Documents\VN Shelf downloads\\<title>** unless you choose another folder under
+  **Download to**.
+
+## After the download
+- **Archives** (.rar, multi-part .rar, .zip, .7z, .lzh) are unpacked with [7-Zip](https://www.7-zip.org/)
+  into the same folder, and the archives are then deleted (tick **Keep archives after unpacking**
+  to keep them). VN Shelf finds 7-Zip in its usual install folder; otherwise point to `7z.exe` under
+  **7-Zip**.
+- The game is then added to your library **already linked to its VNDB entry**, with its save folder
+  found the same way as [[Importing a VN folder]].
+- **Disc images** (.iso, .mdf, .bin/.cue…) and installers can't be set up automatically. The download
+  shows **Install it, then add it** with **Show folder**: mount or run it, install, then add the game
+  with **+**.
+
+## For server admins: the index
+VN Shelf looks for a file named `vnshelf-index.json` anywhere the account can see (using the
+server's search) and reads it. Paths in it are relative to the folder it's in:
+
+```json
+{
+  "version": 1,
+  "generated": "2026-10-15T00:00:00Z",
+  "items": [
+    {
+      "path": "Brand/Title",
+      "kind": "folder",
+      "group": "Brand",
+      "title": "Original title",
+      "titleEn": "Romanized title",
+      "vids": ["v1234"],
+      "igdb": null,
+      "edition": "Limited edition",
+      "part": null,
+      "size": 123456789,
+      "files": [{ "path": "Brand/Title/game.rar", "size": 123456789, "mtime": 1700000000 }]
+    }
+  ]
+}
+```
+
+- `kind`: `folder`, `file` or `multipart`.
+- `vids`: VNDB ids. One disc that holds several VNs lists them all.
+- `igdb`: an IGDB id for games that aren't on VNDB.
+- `part`: for parts of one VNDB entry that were released separately (each part is its own item).
+- `size` and each file's `size` are checked after downloading.

@@ -7,6 +7,7 @@
 - [[Finding save folders]]
 - [[Library, categories and tags]]
 - [[VNDB list sync]]
+- [[Archive downloads]]
 - [[Companion tools]]
 - [[History, backups and export]]
 - [[Conflicts and safety]]
