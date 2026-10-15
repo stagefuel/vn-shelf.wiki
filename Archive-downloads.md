@@ -39,6 +39,8 @@ server that keeps a VN index, VN Shelf can download VNs from it and add them to 
   **7-Zip**.
 - The game is then added to your library **already linked to its VNDB entry**, with its save folder
   found the same way as [[Importing a VN folder]].
+- A **part** of a VN (released separately, but one entry on VNDB) is added as its own game named
+  with its part, for example "Schwarzesmarken 紅血の紋章". See [[VNDB list sync]] for how parts sync.
 - **Disc images** (.iso, .mdf, .bin/.cue…) and installers can't be set up automatically. The download
   shows **Install it, then add it** with **Show folder**: mount or run it, install, then add the game
   with **+**.

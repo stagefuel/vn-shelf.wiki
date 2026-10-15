@@ -112,3 +112,14 @@ sync. Settings → VNDB shows the last error.
 - **A game doesn't sync.** It needs to be linked to VNDB: on its page, **Find on VNDB…**.
 - **Changes on the website take a while to appear.** Press **Sync with VNDB now**, or wait for the
   15-minute sync.
+
+## Parts on one VNDB entry
+Some VNs came out in parts that VNDB lists as one entry (for example Schwarzesmarken: 紅血の紋章 and
+殉教者たち). In VN Shelf each part is its own game, with its own program, saves and play time, and
+when several games are on the same VNDB entry they sync to your list as one VN:
+- **Reading status:** Playing while you're partway through (a part started or finished, but not
+  all); Finished only once every part is Finished. Stalled, Dropped and Wishlist come from any part.
+- **Rating:** the part you rated last.
+- **Started:** the earliest part's. **Finished:** the last part's, once every part is finished.
+- **Labels:** every part's.
+- A change made on VNDB (status, rating, a date, a label) applies to every part.
