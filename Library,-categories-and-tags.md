@@ -66,8 +66,9 @@ appear in the sidebar like folders, with a count.
   game's page.
 - **Put a game in a category:** on the game's page, click the category chips (a game can be in
   several).
-- **Rename or delete:** open the category from the sidebar, then **Rename or delete…**. Deleting
-  removes only the category; the games stay.
+- **Rename or delete:** open the category from the sidebar, then **✎**. Deleting removes only the
+  category; the games stay.
+- **Reorder:** drag categories in the sidebar.
 
 Categories are saved with each game, so every PC sees them.
 
@@ -136,6 +137,11 @@ with that tag.
 For a game that isn't linked to VNDB and still has the title guessed from its folder name, VN Shelf
 uses the name the game shows in its window title when you play it, tidied up (without version
 numbers, "trial" markers or engine names). A title you typed, or one from VNDB, is never replaced.
+
+## Covers
+**Change cover…** (Details box on a game's page) lists every cover VNDB has for the game: the VN's own
+and each release's front and digital covers, Japanese releases first. Or choose **Upload image…** and
+crop your picture to the cover shape: drag to move it, scroll or use the slider to zoom.
 
 ## Notes
 Each game has a **Notes** box for routes you've finished, where you stopped, or anything else.

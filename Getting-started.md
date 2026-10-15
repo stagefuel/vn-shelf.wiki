@@ -21,8 +21,10 @@ VN Shelf asks two things:
 You can also pick the language here (Automatic, English or 日本語).
 
 ## 3. Add your games
-- **One game:** drag its `.exe` onto the VN Shelf window, or use **+ Add game**. Pick the match from
-  VNDB to get its cover, description and tags.
+- **One game:** drag its `.exe` (or a shortcut to it) onto the VN Shelf window, or use **+ Add game**.
+  Pick the match from VNDB to get its cover, description and tags.
+- **On your second PC,** adding a game the first PC already added offers **Set up on this PC**, so it
+  isn't added twice.
 - **A whole folder of games:** use **Import folder…**. See [[Importing a VN folder]].
 
 ![A game page](https://raw.githubusercontent.com/stagefuel/vn-shelf/main/docs/screenshots/game.png)

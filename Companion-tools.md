@@ -27,6 +27,18 @@ Tools are set **per PC**, because they're installed in different places on each 
 | meikipop | Start with every game; leave "close with the game" off if you also use it elsewhere. |
 | Magpie | Start after a few seconds, then scale the game window with Magpie's hotkey. |
 
+## LunaTranslator
+Set `LunaTranslator.exe` in **Settings → Games & tools**, then tick **Start through LunaTranslator** on
+a game's page.
+- If the game is in Luna's game list, VN Shelf starts it the way Luna's own desktop shortcuts do
+  (`LunaTranslator.exe --Exec <id>`), so the hook is attached from the start. Luna's own settings
+  (including its Locale Emulator option) apply.
+- If Luna doesn't know the game yet, or Luna is already open, Luna is opened and the game started as
+  usual; attach as you normally would.
+- Luna stays open after the game closes; VN Shelf only waits for the game itself.
+- Luna's game IDs differ per PC, so they're looked up each time and never shared.
+- Luna's own game shortcuts can be added as games: VN Shelf follows them to the real game.
+
 ## Notes
 - If a tool fails to start, the game still runs, and a message says which tool failed.
 - Tools that you set to keep running (close-with-game off) are left open when the game closes.
