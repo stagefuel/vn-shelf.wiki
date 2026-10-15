@@ -15,9 +15,16 @@ Clicking **VN Shelf** in the top-left corner always brings you back to Home.
 
 **All games** (sidebar) shows everything. The toolbar shows how many games match, any active
 filters (with **×** to clear them), and **Sort by**:
-- Title, Last played, Recently added, Release date, VNDB rating, Length, Time played
+- Title, Last played, Recently added, Release date, VNDB rating, Length, Time played, Reading status,
+  Your rating, Started, Finished
 
-Your sort choice is remembered.
+**Views** (the switch at the top right):
+- **Covers:** the cover grid.
+- **List with covers:** one line per game with a small cover.
+- **Compact list:** one text line per game.
+
+Both lists have columns for reading status, your rating, Started, Finished and time played; click a
+column header to sort by it. Your sort and view are remembered.
 
 **Play time** is the time the game itself ran, on all your PCs together (hover over it on a game's
 page to see each PC's share). Launchers, the wait after a game closes and time the PC was asleep
