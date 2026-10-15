@@ -8,7 +8,7 @@ status, rating or label on either side, and the other side follows.
 2. Create a token with **Access to my list** and **Edit my list** ticked, and copy it.
 3. In VN Shelf, open **Settings → VNDB**, paste the token and press **Connect**.
 
-The first sync starts straight away. **Your VNDB list** then appears in the sidebar.
+The first sync starts straight away. **My List** then appears in the sidebar.
 
 About the token:
 - It's stored on **this PC only**, encrypted with Windows' credential protection.
@@ -53,8 +53,8 @@ VNDB doesn't let apps **clear** a date. If you clear Started or Finished in VN S
 here, but VNDB keeps its date until you remove it on vndb.org. A date set or changed later on either
 side syncs as usual. Clearing **your rating** works on both sides.
 
-## Your VNDB list
-The **Your VNDB list** page in the sidebar shows the VNs on your list that **aren't in your library**:
+## My List
+The **My List** page in the sidebar shows the VNs on your list that **aren't in your library**:
 cover, status and your rating, with a status filter.
 - **+ Add** puts the VN in your library with its VNDB info and cover. It shows as *Not on this PC*
   until you find its program (**Find…** on its page, or press Play).
