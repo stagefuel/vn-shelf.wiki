@@ -63,6 +63,15 @@ cover, status and your rating, with a status filter.
   from then on.
 - Click a cover to open the VN on vndb.org.
 
+The page opens instantly from the copy kept on your PC, and syncs in the background if the last sync
+was more than two minutes ago.
+
+## Not in Library
+Clicking a reading status in the sidebar, or a category named like one of your VNDB labels, also lists
+the VNs with that status or label on your list that aren't in your library. They're in a separate
+**Not in Library** group below your own games. Untick **Show Not in Library** in the toolbar (or in
+Settings → VNDB) to hide them.
+
 ## When it syncs
 - when VN Shelf starts
 - every 15 minutes while it runs (also in the tray)
