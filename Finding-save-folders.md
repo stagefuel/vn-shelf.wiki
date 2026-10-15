@@ -33,6 +33,19 @@ It also finds:
 - folders **named after the game** in AppData (Roaming, Local, LocalLow), Documents, `My Games`
   and Saved Games, including one level inside the developer's folder (`AppData\枕\サクラノ刻`)
 
+**When the files don't show the engine:** for a game linked to VNDB, VN Shelf asks VNDB which
+engine the game's release uses and suggests that engine's usual save folder. Auto-detect then says
+"VNDB says this is a … game".
+- It uses the engine of the official Japanese Windows release first, then other official Windows
+  releases. Fan ports and console versions are skipped.
+- Only the most likely engine counts. If VN Shelf doesn't know that engine (Ever17's official
+  release uses "MAGES. Engine", for example), there's no hint.
+- It's only a hint. An engine recognised from the files always wins, VNDB isn't asked at all in
+  that case, and a save folder that already has files in it still ranks higher. Folders you set
+  yourself are never changed.
+- The game page header shows **Engine (VNDB): …** for these games. VNDB's answer is kept on that
+  PC for a week.
+
 See [[Known save locations]].
 
 ## Found while you play
