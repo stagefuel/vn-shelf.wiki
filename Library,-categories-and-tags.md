@@ -138,6 +138,12 @@ For a game that isn't linked to VNDB and still has the title guessed from its fo
 uses the name the game shows in its window title when you play it, tidied up (without version
 numbers, "trial" markers or engine names). A title you typed, or one from VNDB, is never replaced.
 
+## Games that aren't on VNDB
+In a game's **Find on VNDB…** dialog, **Search IGDB instead** searches IGDB. Picking a result sets the
+title, developer and cover, and the game page shows IGDB's description, release date and platforms.
+IGDB is only searched when you press that button, never while adding or importing games. Searches go
+through VN Shelf's proxy, which holds IGDB's key and keeps no request logs.
+
 ## Covers
 **Change cover…** (Details box on a game's page) lists every cover VNDB has for the game: the VN's own
 and each release's front and digital covers, Japanese releases first. Or choose **Upload image…** and
