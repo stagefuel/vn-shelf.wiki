@@ -16,7 +16,14 @@ Clicking **VN Shelf** in the top-left corner always brings you back to Home.
 **All games** (sidebar) shows everything. The toolbar shows how many games match, any active
 filters (with **×** to clear them), and **Sort by**:
 - Title, Last played, Recently added, Release date, VNDB rating, Length, Time played, Reading status,
-  Your rating, Started, Finished
+  Your rating, Started, Finished, **My order**
+
+Each view keeps its own sort: All games, every category and every reading status. Renaming a
+category keeps its sort.
+
+**My order:** drag a cover (or a list line) onto another game to move it there. Hold it near the
+top or bottom edge to scroll. The order is shared by every view that uses My order, and syncs to
+your other PCs with your settings.
 
 **Views** (the switch at the top right):
 - **Covers:** the cover grid.
@@ -52,8 +59,9 @@ Finished when you re-read something. Click the status button next to **Play** an
 them. They sync to your other PCs with the game.
 - Statuses in use appear in the sidebar under **Reading status**, with counts. A game is listed under
   each of its statuses; click one to list those games.
-- Each cover shows the main status (in the order Finished, Reading, On hold, Dropped, Plan to read)
-  and "+1" for each other one. **Sort by → Reading status** sorts by the main status.
+- Each cover has a coloured ribbon in the top-left corner for its main status (hover for all of
+  them), and the line under the cover shows the main status (in the order Finished, Reading, On
+  hold, Dropped, Plan to read) and "+1" for each other one. **Sort by → Reading status** sorts by the main status.
 - Playing a game for more than a minute adds **Reading** if it had no status, or only **Plan to
   read**. Nothing is taken away.
 

@@ -13,6 +13,16 @@ From 0.3.0, VN Shelf updates itself.
   **Show every version** for the full history. **GitHub page** opens the project.
 - **Turn the automatic check off:** untick **Check for updates when VN Shelf starts**.
 
+## Installing updates automatically
+**Settings → Updates & about → Install updates → Install automatically** skips the pop-up. When
+VN Shelf finds a new version (at start, and twice a day while it keeps running), it:
+1. downloads it quietly, checked the same way as below;
+2. waits for a quiet moment: no game running or starting, no saves being copied, and the window
+   closed, hidden or minimized, or no keyboard/mouse use for five minutes;
+3. restarts into the new version. If it was in the tray, it starts in the tray again.
+
+The next start shows **Updated to …**. **Ask first** (the default) keeps the pop-up.
+
 ## What "Update and restart" does
 1. Downloads the new portable `.exe` from the GitHub release.
 2. Checks its size and SHA-256 checksum against what GitHub publishes. A mismatch is refused.
