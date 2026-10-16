@@ -22,6 +22,11 @@ server that keeps a VN index, VN Shelf can download VNs from it and add them to 
 - A card's badge shows whether the VN is already in your library, on My List, or downloading.
 - Click a card for its size, edition or part, folder, and VNDB/IGDB links.
 - My List cards get a **↓** button for VNs the archive has.
+- **Versions and parts:** a VN with several versions (an original disc and an HD build, say) or parts
+  released separately has one card. Clicking it, or its ↓, lists them with their size and whether
+  each is in your library; parts also have **↓ All parts**.
+- **New in the archive** on Home lists VNs added in the last 30 days (counted from when this PC
+  first connected) that aren't in your library.
 
 ## Downloading
 **↓** puts a VN in the download queue at the top of the Archive page.
@@ -77,3 +82,4 @@ server's search) and reads it. Paths in it are relative to the folder it's in:
 - `part`: for parts of one VNDB entry that were released separately (each part is its own item).
 - Several items with the same `vids` and no `part` are versions or editions of one VN; `edition` labels each.
 - `size` and each file's `size` are checked after downloading.
+- `added`: when the item first appeared (ISO time), for "New in the archive".
