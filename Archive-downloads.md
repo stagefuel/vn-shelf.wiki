@@ -50,6 +50,25 @@ server that keeps a VN index, VN Shelf can download VNs from it and add them to 
   shows **Install it, then add it** with **Show folder**: mount or run it, install, then add the game
   with **+**.
 
+## Uploading
+Accounts that are allowed to upload to the archive also get:
+- **↑ Upload to the archive…** on a game's page, for a game in your library.
+- **↑ Upload** on the Archive page, for any folder or file (an installer, a disc image, an archive).
+
+In the upload window:
+- **VNDB:** the VN it is (filled in from the game; search to change it). **Release:** optionally the
+  exact VNDB release. **Part** / **Edition:** optional labels.
+- **Group:** the folder it goes in (the developer's folder is suggested; **New folder…** makes one).
+  The line under it shows exactly where it will go. If that VN is already there, the upload goes
+  next to it as "<title> (<edition or part>)", so nothing is mixed or overwritten.
+- **Leave out save folders** (on by default): your own saves stay out. From a game's page, the
+  game's save locations are left out too.
+
+A folder is packed into one .zip with 7-Zip first (it needs free space about the size of the game),
+then uploaded in pieces: **❚❚** pauses, **▶** carries on from where it stopped, even after closing VN
+Shelf. A `vnshelf.json` beside the upload records what you pinned it to, and the archive's index
+uses that instead of guessing.
+
 ## For server admins: the index
 VN Shelf looks for a file named `vnshelf-index.json` anywhere the account can see (using the
 server's search) and reads it. Paths in it are relative to the folder it's in:
@@ -83,3 +102,5 @@ server's search) and reads it. Paths in it are relative to the folder it's in:
 - Several items with the same `vids` and no `part` are versions or editions of one VN; `edition` labels each.
 - `size` and each file's `size` are checked after downloading.
 - `added`: when the item first appeared (ISO time), for "New in the archive".
+- A folder with a `vnshelf.json` (written by a VN Shelf upload: `vids`, `igdb`, `release`, `part`,
+  `edition`, `uploader`) should be indexed with those values.
