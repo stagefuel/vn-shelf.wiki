@@ -48,7 +48,7 @@ server that keeps a VN index, VN Shelf can download VNs from it and add them to 
   with its part, for example "Schwarzesmarken 紅血の紋章". See [[VNDB list sync]] for how parts sync.
 - **Disc images** (.iso, .mdf, .bin/.cue…) and installers can't be set up automatically. The download
   shows **Install it, then add it** with **Show folder**: mount or run it, install, then add the game
-  with **+**.
+  with **+**. **✕** takes it off the list, keeping or deleting the downloaded files.
 
 ## Uploading
 Accounts that are allowed to upload to the archive also get:
